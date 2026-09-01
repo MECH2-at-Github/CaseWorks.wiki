@@ -1,5 +1,6 @@
 # CaseWonks Custom Navigation and History
 Input field to enter a case number. CF and DD buttons to open to CaseFile and DocumentDiscovery, respectively. Input field doubles as a history tracker, for visits to CaseFile.  
+Home Page link always available, with right click opening the page in a new tab.  
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b7a1d3f5-b8bb-4be4-aa01-bece7ba0b431" />
 
 # Side Navigation
