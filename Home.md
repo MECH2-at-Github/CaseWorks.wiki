@@ -13,4 +13,4 @@ A: If it doesn't, I'll do my best to make it work. The most likely point of fail
 
 Q: What does it do?  
 A: Mostly changes text in tables (doc types, short notes, links, dates/times, etc.). Some links are changed to open in new tabs.
-   Check the links to the right of the FAQs for links to explanations of other functions.
+   Check the links to the right of the FAQs for explanations of other functions.
