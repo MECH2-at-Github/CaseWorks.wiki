@@ -1,9 +1,18 @@
 # CaseWonks Custom Navigation and History
-Input field to enter a case number. CF and DD buttons to open to CaseFile and DocumentDiscovery, respectively. Input field doubles as a history tracker, for visits to CaseFile.  
-Home Page link always available, with right click opening the page in a new tab.  
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/b7a1d3f5-b8bb-4be4-aa01-bece7ba0b431" />
+* The Home Page link is always available, with right click opening the Home Page in a new tab.  
+* Input field added to enter a case number with buttons to open to CaseFile (CF) and DocumentDiscovery (DD).  
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b7a1d3f5-b8bb-4be4-aa01-bece7ba0b431" />  
+
+* Input field doubles as a history tracker, tracking visits to CaseFile.  
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/d1c5c0d2-bcb2-4472-bb66-e4c0eed40dd2" />
+
+
+***
 
 # Side Navigation
-Collapsed, rearranged, restyled. Plus a link to "Manage My Subs" added.  
+* Collapsed, rearranged, restyled.
+* Added a "Manage My Subs" link which opens the subscriptions page filtered to your username.  
 <img width="111" alt="image" src="https://github.com/user-attachments/assets/018ede07-eb19-433d-a1b5-865fa7a8c1f5" />  
-Join Leave Team DocBox and Admin sections were collapsed. NCT page links moved to CaseWorks Links, which is also collapsed.
+
+* The "Join Leave Team DocBox" and "Admin" sections were collapsed.  
+* NCT page links are all moved to "CaseWorks Links", which is also collapsed.
