@@ -1,4 +1,4 @@
-# CaseWonks Custom Navigation and History
+## Custom Navigation and History
 * The Home Page link is always available, with right click opening the Home Page in a new tab.  
 * Input field added to enter a case number with buttons to open to CaseFile (CF) and DocumentDiscovery (DD).  
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b7a1d3f5-b8bb-4be4-aa01-bece7ba0b431" />  
@@ -9,10 +9,21 @@
 
 ***
 
-# Side Navigation
+## Side Navigation Tree
 * Collapsed, rearranged, restyled.
 * Added a "Manage My Subs" link which opens the subscriptions page filtered to your username.  
 <img width="111" alt="image" src="https://github.com/user-attachments/assets/018ede07-eb19-433d-a1b5-865fa7a8c1f5" />  
 
 * The "Join Leave Team DocBox" and "Admin" sections were collapsed.  
-* NCT page links are all moved to "CaseWorks Links", which is also collapsed.
+* NCT page links are all moved to "CaseWorks Links", which is also collapsed.  
+
+***
+
+## PDF Mini-Preview  
+* When the PDF Mini-Preview is visible, right clicking on the file link **(view_123456)** opens the full-screen PDF viewer.  
+* Escape closes the viewer.  
+
+## PDF Full-screen Viewer  
+* Scrolling on top of the PDF changes pages, instead of zoom level.  
+* Scrolling on the side of the PDF still changes zoom level.  
+* Escape closes the viewer.
