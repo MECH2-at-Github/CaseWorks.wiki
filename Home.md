@@ -13,6 +13,12 @@ Q:&ensp;Is it safe to use?
 A:&ensp;All changes are client side (your browser); there's no data sent by the script anywhere.  
 &emsp;CaseWonks does not directly submit any forms; the user is still required to click buttons to save changes.
   
+Q:&ensp;Is this sanctioned by NCT?  
+A:&ensp;It's neither sanctioned nor acknowledged by them. NCT is welcome to implement any enhancements added to this script, but due to limited resources this is unlikely.  
+  
+Q:&ensp;Is this sanctioned by SLC?  
+A:&ensp;It's not sanctioned by SLC IT, but it is acknowledged by my supervisor. Everyone is welcome to use the script with this understanding.  
+  
 Q:&ensp;Why did you make this?  
 A:&ensp;I don't like to be miserable while I work.
   
