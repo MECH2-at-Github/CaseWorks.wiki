@@ -12,7 +12,8 @@
 ## Side Navigation Tree
 * Collapsed, rearranged, restyled.
 * Added a "Manage My Subs" link which opens the subscriptions page filtered to your username.  
-<img width="111" alt="image" src="https://github.com/user-attachments/assets/018ede07-eb19-433d-a1b5-865fa7a8c1f5" />  
+* Added a "All My Docs" link which opens the "All Documents" page.  
+<img width="150" alt="side navigation tree" src="https://github.com/user-attachments/assets/f68dfe62-18c3-4ec0-8cc4-8dca5eaf4a36" />
 
 * The "Join Leave Team DocBox" and "Admin" sections were collapsed.  
 * NCT page links are all moved to "CaseWorks Links", which is also collapsed.  
@@ -20,7 +21,7 @@
 ***
 
 ## PDF Mini-Preview  
-* When the PDF Mini-Preview is visible, right clicking on the file link **(view_123456)** opens the full-screen PDF viewer.  
+* When the PDF Mini-Preview is visible, right clicking on the file link **(213476)** opens the full-screen PDF viewer.  
 * Escape closes the viewer.  
 
 ## PDF Full-screen Viewer  
